@@ -16,6 +16,10 @@ Provider: Google
 
 Name: OAuth App
 
+
+![obraz](https://user-images.githubusercontent.com/43808701/216716050-d45100d7-ee1f-4315-a094-803c00b76b91.png)
+
+
 Client id: *insert client id from Google*
 
 Secret key: *insert secret key from Google*
