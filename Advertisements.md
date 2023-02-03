@@ -1,1 +1,1 @@
-Here
+The product carousel shows the advertised products. It is displayed on the main screen of the application. It moves round automatically but can be also moved manually using the arrow buttons.
