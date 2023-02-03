@@ -2,3 +2,5 @@ To start shopping, click on the word "START SHOPPING". Under the inscription "Yo
 ![sklep_product_list](https://user-images.githubusercontent.com/43818366/216724411-5700147a-380d-4b69-8b74-acaf9f6eb6a6.png)
 ![product_list_2](https://user-images.githubusercontent.com/43818366/216724416-bf71d80d-ef19-4665-911d-b1f4ae734edd.png)
 ![product_list_3](https://user-images.githubusercontent.com/43818366/216724424-14dd207a-d375-49ab-8ab3-56b9609dab21.png)
+![buy](https://user-images.githubusercontent.com/43818366/216724528-812749ac-d9b2-4b57-b015-9fc6903454da.png)
+![bought](https://user-images.githubusercontent.com/43818366/216724537-2736fe2a-28b2-443a-8d41-376b8fd182df.png)
