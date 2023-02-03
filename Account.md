@@ -1,0 +1,3 @@
+The user has the choice of creating an account or logging in. When creating an account, the following data is provided: username, password, first name, last name, email, address 1, address 2, town/city, postcode, country. When logging in, the username and password are provided, or the user has the option of logging in using a Google account.
+
+After logging in, the user can view and edit their data. This is possible by clicking on "My account" and then "Edit", changing the data and clicking on the "Save" button.
