@@ -1,3 +1,5 @@
+Used open-source django-allauth https://django-allauth.readthedocs.io/en/latest/installation.html 
+
 To Google authentication to work, admin has to create site (url http://127.0.0.1:8000/admin/sites/site/2/change/):
 
 Parameters: 
