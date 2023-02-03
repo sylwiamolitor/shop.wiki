@@ -1,0 +1,1 @@
+The application also has the ability to filter items. You can search for them by name, as well as by price range - the user enters the minimum and/or maximum value.
