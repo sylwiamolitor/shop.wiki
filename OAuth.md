@@ -16,10 +16,6 @@ Provider: Google
 
 Name: OAuth App
 
-
-![obraz](https://user-images.githubusercontent.com/43808701/216716050-d45100d7-ee1f-4315-a094-803c00b76b91.png)
-
-
 Client id: *insert client id from Google*
 
 Secret key: *insert secret key from Google*
@@ -28,3 +24,11 @@ and also add "http://127.0.0.1:8000/google" to Sites.
 
 
 Client id and secret key can be generated on Google Cloud. On Google Cloud urls must be definied:  http://127.0.0.1 as JavaScript source and  http://127.0.0.1:8000/accounts/google/login/callback/ as Authorized redirect URIs.
+
+
+![obraz](https://user-images.githubusercontent.com/43808701/216716458-541a1f26-8644-4b34-9860-e48e96f5f121.png)
+
+![obraz](https://user-images.githubusercontent.com/43808701/216716491-06aef9b1-9ba1-4984-861e-0028f08ab836.png)
+
+![obraz](https://user-images.githubusercontent.com/43808701/216716637-a626581b-25f7-4dd7-a93d-173c62fb9404.png)
+
