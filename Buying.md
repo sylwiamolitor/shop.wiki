@@ -1,4 +1,4 @@
-To start shopping, click on the word "START SHOPPING". Available products are displayed in the form of a scrollable list with every list object containing: name, price, quantity in stock, image. 
+To start shopping, click on the button "START SHOPPING". Available products are displayed in the form of a scrollable list with every list object containing: name, price, quantity in stock, image. 
 ![product_list_3](https://user-images.githubusercontent.com/43818366/216724424-14dd207a-d375-49ab-8ab3-56b9609dab21.png)
 ![product_list_2](https://user-images.githubusercontent.com/43818366/216724416-bf71d80d-ef19-4665-911d-b1f4ae734edd.png)
 
