@@ -17,5 +17,5 @@ After entering the correct data, the message “Transaction successful!“ is di
 ![supcomp_buy_6](https://user-images.githubusercontent.com/43818366/216765044-5f7e9b1d-a396-441f-9f7b-65aa417191ad.png)
 
 When you display the available products again using "START SHOPPING", you will notice that the quantity of the product has decreased by the set amount. A side panel with info about logged in user is displayed on all these pages.
-![supcomp_buy_7](https://user-images.githubusercontent.com/43818366/216765052-656d4c4f-0775-4ba5-8866-f99c9c694189.png)
+![tomek_bought_supercomp](https://user-images.githubusercontent.com/43818366/216765279-bdf71584-d1d8-4c54-ac59-31232b5460ac.png)
 
