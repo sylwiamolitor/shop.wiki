@@ -1,6 +1,6 @@
 To start shopping, click on the word "START SHOPPING". Available products are displayed in the form of a scrollable list with every list object containing: name, price, quantity in stock, image. 
-![product_list_2](https://user-images.githubusercontent.com/43818366/216724416-bf71d80d-ef19-4665-911d-b1f4ae734edd.png)
 ![product_list_3](https://user-images.githubusercontent.com/43818366/216724424-14dd207a-d375-49ab-8ab3-56b9609dab21.png)
+![product_list_2](https://user-images.githubusercontent.com/43818366/216724416-bf71d80d-ef19-4665-911d-b1f4ae734edd.png)
 
 To progress to buying page, user must click the "Buy" button on the product element. On the product buying page, the user must enter the number of products to buy and confirm it with the "BUY" button. 
 ![supercomputer_buy_1](https://user-images.githubusercontent.com/43818366/216764977-09f82b54-a941-4fe3-a77d-372ae4ea1f92.png)
