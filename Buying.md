@@ -6,9 +6,8 @@ To progress to buying page, user must click the "Buy" button on the product elem
 ![supercomputer_buy_1](https://user-images.githubusercontent.com/43818366/216764977-09f82b54-a941-4fe3-a77d-372ae4ea1f92.png)
 
 If the user enters a number greater than what is in stock, the red text “The selected product quantity is not in stock!” will appear. 
-![supcomp_buy_2](https://user-images.githubusercontent.com/43818366/216764983-a556e12c-4dda-44d7-b0ab-619f74a12817
+![supcomp_buy_2](https://user-images.githubusercontent.com/43818366/216764983-a556e12c-4dda-44d7-b0ab-619f74a12817.png)
 ![supcomp_buy_3](https://user-images.githubusercontent.com/43818366/216765016-9f22121b-e941-459f-a6eb-9b51866df754.png)
-.png)
 
 There is also protection against entering letters. 
 ![supcomp_buy_4](https://user-images.githubusercontent.com/43818366/216765021-86a015c8-d007-4933-8831-1c1eeec02498.png)
